@@ -1,0 +1,20 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Maria Silva"
+    },
+    {
+      "id": 3,
+      "nome": "Ana"
+    },
+    {
+      "id": 4,
+      "nome": "Alice"
+    },
+    {
+      "id": 5,
+      "nome": "Bob"
+    }
+  ]
+}
